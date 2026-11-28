@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sda-vision"
+version = "0.1.0"
+readme = "README.md"
+description = "Semantic Difference Alignment for vision-language encoder post-training"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.3", "open_clip_torch", "Pillow", "numpy"]
+
+[project.optional-dependencies]
+data = ["openai", "einops"]
+plots = ["matplotlib"]
+
+[project.urls]
+Repository = "https://github.com/06Yujie/SDA"
+Paper = "https://arxiv.org/abs/2611.32817"
+Dataset = "https://huggingface.co/datasets/Yuuuuu0709/VarFamily-40K"
+
+[project.scripts]
+sda-train = "sda.training.train:main"
+sda-rewrite = "sda.data.rewrite:main"
+sda-edit = "sda.data.edit:main"
+sda-filter = "sda.data.filter:main"
+
+[tool.setuptools.packages.find]
+include = ["sda*"]
