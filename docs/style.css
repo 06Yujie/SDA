@@ -22,3 +22,6 @@
 
 .affiliations{margin-bottom:8px}.author-notes{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 18px;font-size:12px;line-height:1.6;color:var(--muted);margin:0 0 23px}.example-bottom>div:first-child{flex-wrap:wrap}#example-load-status{font-size:12px;color:var(--blue)}
 @media(max-width:650px){.author-notes{font-size:11px;gap:5px 12px;margin-bottom:20px}#example-load-status{font-size:11px}}
+
+.affiliations-full{display:flex;flex-direction:column;align-items:center;gap:5px;margin-top:8px;margin-bottom:8px}.affiliations-full .affiliation-row{display:flex;justify-content:center;align-items:baseline;flex-wrap:nowrap;gap:22px}.affiliations-full .affiliation-row>span{white-space:nowrap}.affiliations-full sup{margin-left:0;margin-right:1px}
+@media(max-width:850px){.affiliations-full .affiliation-row{flex-wrap:wrap;gap:4px 16px}}
