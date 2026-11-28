@@ -1,4 +1,4 @@
-# Beyond Image–Text Pairs: Aligning Semantic Changes for Fine-Grained Visual Understanding**
+# Beyond Image–Text Pairs: Aligning Semantic Changes for Fine-Grained Visual Understanding
 
 [Project page](https://06yujie.github.io/SDA/) · [Paper](https://arxiv.org/abs/2611.32817) · [Dataset](https://huggingface.co/datasets/Yuuuuu0709/VarFamily-40K)
 
