@@ -1,6 +1,4 @@
-# Beyond Image–Text Pairs
-
-**Aligning Semantic Changes for Fine-Grained Visual Understanding**
+# Beyond Image–Text Pairs: Aligning Semantic Changes for Fine-Grained Visual Understanding**
 
 [Project page](https://06yujie.github.io/SDA/) · [Paper](https://arxiv.org/abs/2611.32817) · [Dataset](https://huggingface.co/datasets/Yuuuuu0709/VarFamily-40K)
 
@@ -11,8 +9,6 @@ SDA loss-based post-training learns corresponding changes in visual and textual 
 ![Overview of VarFamily-40K construction and SDA loss-based post-training](assets/method.png)
 
 VarFamily-40K pairs targeted caption edits with corresponding image edits, followed by pixel and semantic consistency checks. SDA loss aligns paired visual and textual changes and separates them from changes in other groups. Post-training combines SDA loss with pairwise sigmoid matching.
-
-[View the vector figure](assets/method.pdf)
 
 ## Installation
 
