@@ -5,6 +5,7 @@
 [![Project Page](https://img.shields.io/badge/Project-Page-7ba83b.svg)](https://06yujie.github.io/SDA/)
 [![Dataset](https://img.shields.io/badge/Hugging%20Face-VarFamily--40K-ffd21e.svg)](https://huggingface.co/datasets/Yuuuuu0709/VarFamily-40K)
 
+## Method
 SDA loss-based post-training learns corresponding changes in visual and textual representations. Each VarFamily group contains an original image–text pair and an edited counterpart. The training objective combines pairwise sigmoid matching with directional alignment and margin-based discrimination.
 
 ![Overview of VarFamily-40K construction and SDA loss-based post-training](assets/method.png)
