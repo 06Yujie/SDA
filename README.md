@@ -1,10 +1,11 @@
 # Beyond Image–Text Pairs: Aligning Semantic Changes for Fine-Grained Visual Understanding
 
-[Project page](https://06yujie.github.io/SDA/) · [Paper](https://arxiv.org/abs/2611.32817) · [Dataset](https://huggingface.co/datasets/Yuuuuu0709/VarFamily-40K)
+[![arXiv](https://img.shields.io/badge/arXiv-2611.32817-b31b1b.svg)](https://arxiv.org/abs/2611.32817)
+[![GitHub](https://img.shields.io/badge/GitHub-06Yujie%2FSDA-181717.svg)](https://github.com/06Yujie/SDA)
+[![Project Page](https://img.shields.io/badge/Project-Page-7ba83b.svg)](https://06yujie.github.io/SDA/)
+[![Dataset](https://img.shields.io/badge/Hugging%20Face-VarFamily--40K-ffd21e.svg)](https://huggingface.co/datasets/Yuuuuu0709/VarFamily-40K)
 
 SDA loss-based post-training learns corresponding changes in visual and textual representations. Each VarFamily group contains an original image–text pair and an edited counterpart. The training objective combines pairwise sigmoid matching with directional alignment and margin-based discrimination.
-
-## Method
 
 ![Overview of VarFamily-40K construction and SDA loss-based post-training](assets/method.png)
 
